@@ -8,7 +8,7 @@
 ---
 
 ## Dashboard Preview
-C:\Users\Arvind\OneDrive\Documents\Default Project\uber-ncr-redesign\assets\dashboard_preview.png
+![Uber NCR dashboard](assets/dashboard_preview.png)
 
 ---
 
