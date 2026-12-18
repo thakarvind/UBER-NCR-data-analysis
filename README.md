@@ -8,7 +8,7 @@
 ---
 
 ## Dashboard Preview
-<img width="1280" height="1894" alt="dashboard_preview_" src="https://github.com/user-attachments/assets/57bd71ef-..." />
+C:\Users\Arvind\OneDrive\Documents\Default Project\uber-ncr-redesign\assets\dashboard_preview.png
 
 ---
 
