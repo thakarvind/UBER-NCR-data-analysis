@@ -8,7 +8,7 @@
 ---
 
 ## Dashboard Preview
-![Uber NCR dashboard](assets/dashboard_preview.png)
+<img width="1280" height="1894" alt="dashboard_preview_" src="https://github.com/user-attachments/assets/57bd71ef-..." />
 
 ---
 
